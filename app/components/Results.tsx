@@ -6,6 +6,7 @@ import Image from "next/image";
 interface PersonalityData {
   coffee: string;
   tagline: string;
+  description: string;
   image: string;
   emoji: string;
 }
@@ -87,7 +88,10 @@ export default function Results({ scores, personalities, totalQuestions, onRetak
             <p className="text-lg font-medium" style={{ color: "#6B3A2A" }}>
               &ldquo;{top.tagline}&rdquo;
             </p>
-            <p className="mt-2 text-sm" style={{ color: "#9B7B6B" }}>
+            <p className="mt-3 text-sm leading-relaxed" style={{ color: "#5C3D2E" }}>
+              {top.description}
+            </p>
+            <p className="mt-4 text-sm" style={{ color: "#9B7B6B" }}>
               Your perfect cup:{" "}
               <strong style={{ color: "#3D1F12" }}>{top.coffee}</strong>
             </p>

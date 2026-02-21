@@ -8,24 +8,32 @@ export const PERSONALITIES = {
   "Cozy Classic": {
     coffee: "Medium Roast Drip",
     tagline: "Comfort in every cup",
+    description:
+      "You know that the best moments in life happen slowly. You have a gift for turning ordinary mornings into rituals — the right mug, the right chair, the right pace. Coffee isn't a caffeine hit for you, it's the signal that the day can begin on your terms. Your people love you for your steadiness, and your local barista probably already knows your order.",
     image: "/cozy-classic.jpg",
     emoji: "🛋️",
   },
   "Sweet Enthusiast": {
     coffee: "Caramel Latte",
     tagline: "Life's too short for bitter",
+    description:
+      "You bring the energy that makes everything more fun. Where others see a Tuesday, you see an opportunity. You order the seasonal special, you remember everyone's birthdays, and you genuinely believe life is better with a little sweetness in it. Coffee is part of the experience for you — not just the drink, but the vibe, the moment, the people around you.",
     image: "/caramel-latte.jpg",
     emoji: "🧁",
   },
   "Health Nut": {
     coffee: "Oat Milk Americano",
     tagline: "Wellness in every sip",
+    description:
+      "You treat your body like it matters — because it does. You're not rigid about it, you just feel better when you're taking care of yourself, and that intention carries into everything, including what's in your cup. Clean, honest, and purposeful. You inspire the people around you without even trying, and your morning routine is something most people only aspire to.",
     image: "/oat-americano.jpg",
     emoji: "🏃",
   },
   "Practical Pragmatist": {
     coffee: "Large Drip, Whatever's Fresh",
     tagline: "Just make it work",
+    description:
+      "You get things done. While others are still deciding, you're already halfway through your to-do list. You don't need the fanciest order or the trendiest roast — you need something reliable that keeps you moving. Coffee is fuel, and you respect that. People come to you when they need something actually figured out, and you never let them down.",
     image: "/drip-coffee.jpg",
     emoji: "✅",
   },
